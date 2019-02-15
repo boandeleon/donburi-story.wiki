@@ -5,5 +5,5 @@
 - [Food Prep](Data-Dictionary#food-prep)
 
 [[Data Dictionary]]
-- [[bowl]]
-- [[ingredient]]
+- [bowl](table-bowl)
+- [ingredient](table-ingredient)
