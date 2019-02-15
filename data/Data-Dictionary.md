@@ -1,4 +1,3 @@
-# Data Dictionary
 
 ## Tables
 [bowl](tables/bowl.md)\
