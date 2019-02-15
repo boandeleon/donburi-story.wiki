@@ -1,6 +1,6 @@
 Home
 
-Data Dictionary
+[[Data Dictionary]]
 - [[bowl]]
 - [[ingredient]]
 
