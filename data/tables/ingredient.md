@@ -8,7 +8,6 @@
 
 [$description_table_ingredient]
 
-![alt text][ingredient.png]
 
 ### Columns:
 
