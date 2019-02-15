@@ -1,5 +1,5 @@
 
-![ERD](https://github.com/boandeleon/donburi-story/blob/master/wiki/data/ingredient/ingredient.png)
+![ERD](https://github.com/boandeleon/donburi-story/blob/master/wiki/data/table/ingredient/ingredient.png)
 
 ### Description:
 
@@ -22,3 +22,6 @@
 | PRIMARY | `id` | PRIMARY | [$description_index_PRIMARY] |
 
 
+## Related Documents
+
+![Blah blah document](https://github.com/boandeleon/donburi-story/blob/master/wiki/data/table/ingredient/blahblah.pdf)

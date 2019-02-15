@@ -1,5 +1,5 @@
 
-# Table: `bowl`
+![ERD](https://github.com/boandeleon/donburi-story/blob/master/wiki/data/table/bowl/bowl.png)
 
 ### Description:
 
@@ -20,4 +20,6 @@
 | --- | --- | --- | --- |
 | PRIMARY | `id` | PRIMARY | [$description_index_PRIMARY] |
 
+## Related Documents
 
+![Blah blah document](https://github.com/boandeleon/donburi-story/blob/master/wiki/data/table/bowl/blahblah.pdf)
