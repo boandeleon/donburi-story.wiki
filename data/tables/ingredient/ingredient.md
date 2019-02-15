@@ -6,6 +6,8 @@
 
 [$description_table_ingredient]
 
+![alt text][ingredient.png]
+
 ### Columns:
 
 | Column | Data type | Attributes | Default | Description |
