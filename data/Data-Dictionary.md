@@ -1,7 +1,7 @@
 
 ## Tables
-[bowl](tables/bowl.md)\
-[ingredient](ingredient.md)\
+[bowl](tables/table-bowl.md)\
+[ingredient](tables/table-ingredient.md)\
 tbd_table\
 tbd_table\
 tbd_table\
@@ -13,7 +13,7 @@ tbd_table
 ## Use Cases
 
 ### Shopping
-[ingredient](ingredient.md)
+[ingredient](tables/table-ingredient.md)
 
 ### Food Prep
-[bowl](tables/bowl.md)
+[bowl](tables/table-bowl.md)
