@@ -2,6 +2,8 @@
 
 ## Table: `ingredient`
 
+![ERD](https://github.com/boandeleon/donburi-story/blob/master/images/data/ingredient/ingredient.png)
+
 ### Description:
 
 [$description_table_ingredient]
