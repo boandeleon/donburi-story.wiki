@@ -1,7 +1,5 @@
 
-# Table: `ingredient`
-
-![ERD](https://github.com/boandeleon/donburi-story/blob/master/images/data/ingredient/ingredient.png)
+![ERD](https://github.com/boandeleon/donburi-story/blob/master/wiki/data/ingredient/ingredient.png)
 
 ### Description:
 
