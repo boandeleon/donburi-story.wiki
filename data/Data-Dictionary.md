@@ -2,14 +2,14 @@
 
 ## Tables
 [bowl](tables/bowl.md)\
-[ingredient](ingredient.md)
+[ingredient](ingredient.md)\
 tbd_table\
 tbd_table\
 tbd_table\
 tbd_table\
 tbd_table\
 tbd_table\
-tbd_table\
+tbd_table
 
 ## Use Cases
 
