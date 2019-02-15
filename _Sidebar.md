@@ -5,5 +5,5 @@ Home
 - [[ingredient]]
 
 Use Cases
-- Shopping List
-- Food Prep
+- [Shopping](### Shopping)
+- [Food Prep](###Food Prep)
