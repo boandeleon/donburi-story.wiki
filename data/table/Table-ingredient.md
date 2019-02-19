@@ -1,5 +1,5 @@
 
-![ERD](https://github.com/boandeleon/donburi-story/blob/master/wiki/data/table/ingredient/ingredient.png)
+[[/data/table/ingredient.png|ERD]]
 
 ### Description:
 
